@@ -31,22 +31,26 @@ On **19-20**, choose which of the following will join you on your hunt:
 
 The Hunter's Guild keeps much of its wealth in its libraries. You travel to one of these to prepare for an upcoming hunt.
 
-On **12 or less**, you can ask one of the following:
+- On **12 or less**, you hold 1 information.
+- On **13-18**, you hold 2 information.
+- On **19-20**, you hold 3 information.
+
+You can spend information in the following ways before or during a session:
+
+- **Bonus** (1 info): Get a +10 bonus to a monster knowledge check.
+- **Research** (1 info): Ask a question about a mystery or phenomena from last session and roll a skill check (DM determines skill and DC).
+- **Answer** (2 info): Automatically succeed on your first monster knowledge check (up to DC 25).
+
+#### Examples of useful monster knowledge checks:
 
 - When was a monster like this last seen?
 - How does this monster kill?
 - How dangerous is this monster?
-
-On **13-18**, you can ask one of the above questions and one of the following questions:
-
 - How was this monster hunted before?
 - Why does this monster kill?
 - Is this monster unique?
 - Is this monster intelligent?
 - Can this monster speak?
-
-On **19-20**, you can ask one of the above questions and one of the following questions:
-
 - Why is this monster a problem now?
 - What does this monster fear?
 - What can hurt this monster?
